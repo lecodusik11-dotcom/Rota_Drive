@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/alert_main_layout"
+    android:layout_width="320dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center_horizontal"
+    tools:background="#C62828">
+
+    <TextView
+        android:id="@+id/tv_alert_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/alert_title"
+        android:textColor="@android:color/white"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="DESTINO:"
+        android:textColor="#FFCDD2"
+        android:textSize="12sp"/>
+
+    <TextView
+        android:id="@+id/tv_alert_destination"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:text="Rua José Saldanha, Santo Onofre - Viamão - RS, 94445-210, BR"
+        android:textColor="@android:color/white"
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="VALOR ESTIMADO:"
+        android:textColor="#FFCDD2"
+        android:textSize="12sp"/>
+
+    <TextView
+        android:id="@+id/tv_alert_fare"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:text="R$ 36,32"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="INFO DA VIAGEM:"
+        android:textColor="#FFCDD2"
+        android:textSize="12sp"/>
+
+    <TextView
+        android:id="@+id/tv_alert_trip_info"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:text="UberX · 36 min 18 segundos · 34.47 km"
+        android:textColor="@android:color/white"
+        android:textSize="14sp"
+        android:layout_marginBottom="24dp"/>
+
+
+    <Button
+        android:id="@+id/btn_alert_close"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/alert_action_button" />
+
+</LinearLayout>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/tv_permissions_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Configurações de Permissão"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Seção da Permissão de Sobreposição -->
+    <TextView
+        android:id="@+id/tv_overlay_label"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="Permissão de Alerta Flutuante:"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@id/tv_permissions_title"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/tv_overlay_status"/>
+
+    <TextView
+        android:id="@+id/tv_overlay_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="Concedido"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="@id/tv_overlay_label"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/btn_grant_overlay"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Conceder Permissão de Alerta"
+        app:layout_constraintTop_toBottomOf="@id/tv_overlay_label"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+
+    <!-- Seção do Serviço de Acessibilidade -->
+    <TextView
+        android:id="@+id/tv_accessibility_label"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="Permissão do Copiloto (Leitura de Tela):"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@id/btn_grant_overlay"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/tv_accessibility_status"/>
+
+    <TextView
+        android:id="@+id/tv_accessibility_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="Negado"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="@id/tv_accessibility_label"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/btn_grant_accessibility"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Ativar Copiloto"
+        app:layout_constraintTop_toBottomOf="@id/tv_accessibility_label"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

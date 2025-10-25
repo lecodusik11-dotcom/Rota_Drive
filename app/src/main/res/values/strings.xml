@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nome do Aplicativo -->
+    <string name="app_name">Rota_Drive</string>
+
+    <!-- Títulos e Descrições para o Serviço de Acessibilidade (O Copiloto) -->
+    <string name="accessibility_service_label">Copiloto Rota_Drive</string>
+    <string name="accessibility_service_description">
+        O Copiloto Rota_Drive monitora a tela dos aplicativos de corrida (como Uber e 99)
+        para extrair o endereço de destino da viagem.
+
+        Ao detectar um destino que corresponde a uma Zona de Risco (Mau Acesso, Elevação,
+        ou Vias Precárias), ele exibe um Alerta Flutuante (Overlay) na tela para o motorista,
+        ajudando a evitar rotas problemáticas.
+
+        O serviço NÃO coleta dados pessoais, senhas ou informações de pagamento.
+        Ele é usado exclusivamente para ler o endereço de destino na tela.
+    </string>
+
+    <!-- Strings usadas na MainActivity para status -->
+    <string name="status_granted">Concedido</string>
+    <string name="status_denied">Negado</string>
+    <string name="accessibility_toast_guide">Na lista de apps, encontre e ative o serviço \"Copiloto Rota_Drive\".</string>
+
+    <!-- Título do Alerta de Sobreposição (Overlay) -->
+    <string name="alert_title">ALERTA ROTA DE RISCO</string>
+    <string name="alert_action_button">Entendi</string>
+
+    <!-- Texto de erro para permissão de Sobreposição -->
+    <string name="permission_overlay_needed_title">Permissão de Sobreposição Necessária</string>
+    <string name="permission_overlay_needed_message">Para exibir o alerta de risco sobre outros apps, o Rota_Drive precisa da permissão \"Desenhar sobre outros aplicativos\". Por favor, conceda a permissão nas configurações.</string>
+    <string name="go_to_settings">Acessar Configurações</string>
+
+    <!-- Texto de erro para permissão de Acessibilidade -->
+    <string name="permission_accessibility_needed_title">Ativar Copiloto (Acessibilidade)</string>
+    <string name="permission_accessibility_needed_message">O Copiloto deve ser ativado nas configurações de Acessibilidade para ler o endereço de destino na tela. Por favor, ative o serviço \"Copiloto Rota_Drive\".</string>
+</resources>
